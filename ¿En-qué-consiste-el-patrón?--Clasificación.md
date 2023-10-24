@@ -1,5 +1,4 @@
-¿En qué consiste el patrón? 
-La mayoría de los patrones se describen con muchas formalidad para que la gente pueda reproducirlos en muchos contextos.
+¿En qué consiste el patrón?La mayoría de los patrones se describen con muchas formalidad para que la gente pueda reproducirlos en muchos contextos.
 
 Selecciones que suelen estar presentes en la descripción de una patrón:
 •El propósito: Nos va a explicar el problema y la solución
